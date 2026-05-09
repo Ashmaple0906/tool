@@ -1,0 +1,9 @@
+C:\開発\todo\todo\obj\Debug\todo.vbproj.AssemblyReference.cache
+C:\開発\todo\todo\obj\Debug\todo.vbproj.GenerateResource.cache
+C:\開発\todo\todo\obj\Debug\todo.vbproj.CoreCompileInputs.cache
+C:\開発\todo\todo\obj\Debug\todo.Form2.resources
+C:\開発\todo\todo\bin\Debug\todo.exe.config
+C:\開発\todo\todo\bin\Debug\todo.exe
+C:\開発\todo\todo\bin\Debug\todo.pdb
+C:\開発\todo\todo\obj\Debug\todo.exe
+C:\開発\todo\todo\obj\Debug\todo.pdb

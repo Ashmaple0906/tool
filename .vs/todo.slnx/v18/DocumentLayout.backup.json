@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u958B\u767A\\todo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE2EE02-C6B9-48A7-A1FB-CD5301023061}|todo\\todo.vbproj|c:\\\u958B\u767A\\todo\\todo\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{3DE2EE02-C6B9-48A7-A1FB-CD5301023061}|todo\\todo.vbproj|solutionrelative:todo\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|todo||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE2EE02-C6B9-48A7-A1FB-CD5301023061}|todo\\todo.vbproj|c:\\\u958B\u767A\\todo\\todo\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{3DE2EE02-C6B9-48A7-A1FB-CD5301023061}|todo\\todo.vbproj|solutionrelative:todo\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DE2EE02-C6B9-48A7-A1FB-CD5301023061}|todo\\todo.vbproj|c:\\\u958B\u767A\\todo\\todo\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|8998e48e-b89a-4034-b66e-353d8c1fdc2e"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\\u958B\u767A\\todo\\todo\\Form2.vb",
+              "RelativeDocumentMoniker": "todo\\Form2.vb",
+              "ToolTip": "C:\\\u958B\u767A\\todo\\todo\\Form2.vb",
+              "RelativeToolTip": "todo\\Form2.vb",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-31T12:45:56.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "todo",
+              "DocumentMoniker": "C:\\\u958B\u767A\\todo\\todo\\todo.vbproj",
+              "RelativeDocumentMoniker": "todo\\todo.vbproj",
+              "ToolTip": "C:\\\u958B\u767A\\todo\\todo\\todo.vbproj",
+              "RelativeToolTip": "todo\\todo.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-31T12:59:14.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.vb [\u30C7\u30B6\u30A4\u30F3]",
+              "DocumentMoniker": "C:\\\u958B\u767A\\todo\\todo\\Form2.vb",
+              "RelativeDocumentMoniker": "todo\\Form2.vb",
+              "ToolTip": "C:\\\u958B\u767A\\todo\\todo\\Form2.vb [\u30C7\u30B6\u30A4\u30F3]",
+              "RelativeToolTip": "todo\\Form2.vb [\u30C7\u30B6\u30A4\u30F3]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-31T12:44:35.442Z",
+              "EditorCaption": " [\u30C7\u30B6\u30A4\u30F3]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
